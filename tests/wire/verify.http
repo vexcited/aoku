@@ -1,0 +1,16 @@
+POST /api/v2/session/verify HTTP/1.1
+Host: {host}
+User-Agent: osu!
+Accept-Language: en
+x-api-version: 20261117
+Authorization: Bearer ACCESS
+Accept-Encoding: gzip, deflate, br
+Content-Type: multipart/form-data; boundary=-----------------------------28947758029299
+Content-Length: 204
+
+-------------------------------28947758029299
+Content-Type: text/plain; charset=utf-8
+Content-Disposition: form-data; name=verification_key
+
+abcd1234
+-------------------------------28947758029299--

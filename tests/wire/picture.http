@@ -1,0 +1,5 @@
+GET /menu/banner@2x.png HTTP/1.1
+Host: {host}
+User-Agent: osu-framework
+Accept-Encoding: gzip, deflate, br
+

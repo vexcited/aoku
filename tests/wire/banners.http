@@ -1,0 +1,6 @@
+GET /menu-content.json HTTP/1.1
+Host: {host}
+User-Agent: osu!
+Accept: application/json
+Accept-Encoding: gzip, deflate, br
+

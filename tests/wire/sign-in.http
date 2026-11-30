@@ -1,0 +1,39 @@
+POST /oauth/token HTTP/1.1
+Host: {host}
+User-Agent: osu!
+Accept: application/json
+Accept-Encoding: gzip, deflate, br
+Content-Type: multipart/form-data; boundary=-----------------------------28947758029299
+Content-Length: 961
+
+-------------------------------28947758029299
+Content-Type: text/plain; charset=utf-8
+Content-Disposition: form-data; name=username
+
+probe name
+-------------------------------28947758029299
+Content-Type: text/plain; charset=utf-8
+Content-Disposition: form-data; name=password
+
+p@ss wörd=&"
+-------------------------------28947758029299
+Content-Type: text/plain; charset=utf-8
+Content-Disposition: form-data; name=grant_type
+
+password
+-------------------------------28947758029299
+Content-Type: text/plain; charset=utf-8
+Content-Disposition: form-data; name=client_id
+
+5
+-------------------------------28947758029299
+Content-Type: text/plain; charset=utf-8
+Content-Disposition: form-data; name=client_secret
+
+FGc9GAtyHzeQDshWP5Ah7dega8hJACAJpQtw6OXk
+-------------------------------28947758029299
+Content-Type: text/plain; charset=utf-8
+Content-Disposition: form-data; name=scope
+
+*
+-------------------------------28947758029299--

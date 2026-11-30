@@ -1,0 +1,10 @@
+POST /metadata/negotiate?negotiateVersion=1 HTTP/1.1
+Host: {host}
+Accept: */*
+X-Osu-Version-Hash: {hex32}
+X-Client-Session-ID: {uuid}
+User-Agent: Microsoft SignalR/10.0 (10.0.13+4099f83977f4d29604a9aeb971fb0a7bc1d5f699; macOS; .NET; .NET 10.0.12-dev)
+X-Requested-With: XMLHttpRequest
+Authorization: Bearer ACCESS
+Content-Length: 0
+

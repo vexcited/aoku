@@ -1,0 +1,9 @@
+POST /api/v2/session/verify/reissue HTTP/1.1
+Host: {host}
+User-Agent: osu!
+Accept-Language: en
+x-api-version: 20261117
+Authorization: Bearer ACCESS
+Accept-Encoding: gzip, deflate, br
+Content-Length: 0
+

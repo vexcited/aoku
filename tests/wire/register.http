@@ -1,0 +1,24 @@
+POST /users HTTP/1.1
+Host: {host}
+User-Agent: osu!
+Accept: application/json
+Accept-Encoding: gzip, deflate, br
+Content-Type: multipart/form-data; boundary=-----------------------------28947758029299
+Content-Length: 537
+
+-------------------------------28947758029299
+Content-Type: text/plain; charset=utf-8
+Content-Disposition: form-data; name="user[username]"
+
+probe name
+-------------------------------28947758029299
+Content-Type: text/plain; charset=utf-8
+Content-Disposition: form-data; name="user[user_email]"
+
+probe+mail@example.com
+-------------------------------28947758029299
+Content-Type: text/plain; charset=utf-8
+Content-Disposition: form-data; name="user[password]"
+
+p@ss wörd=&"
+-------------------------------28947758029299--

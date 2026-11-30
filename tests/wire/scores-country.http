@@ -1,0 +1,9 @@
+GET /api/v2/beatmaps/75/scores?type=country&mode=osu&mods[]=HD&mods[]=DT&limit=100 HTTP/1.1
+Host: {host}
+User-Agent: osu!
+Accept: application/json
+Accept-Language: en
+x-api-version: 20261117
+Authorization: Bearer ACCESS
+Accept-Encoding: gzip, deflate, br
+
